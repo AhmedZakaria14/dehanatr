@@ -14,7 +14,7 @@ export default function BlogPost6() {
     "headline": "أفضل أنواع الدهانات لمناخ الرياض الحار — دليل شامل 2025",
     "image": siteImages.blog.post6,
     "author": { "@type": "Organization", "name": "معلم دهانات الرياض" },
-    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://dahanat-alriyadh.com/images/logo.png" } },
+    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://www.paintriyadh.com/images/logo.png" } },
     "datePublished": "2025-02-20"
   };
 

@@ -14,7 +14,7 @@ export default function BlogPost2() {
     "headline": "جوتن 5000 مقابل جوتن 2000 — أيهما أفضل لمنزلك في الرياض؟",
     "image": siteImages.blog.post2,
     "author": { "@type": "Organization", "name": "معلم دهانات الرياض" },
-    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://dahanat-alriyadh.com/images/logo.png" } },
+    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://www.paintriyadh.com/images/logo.png" } },
     "datePublished": "2025-03-10"
   };
 

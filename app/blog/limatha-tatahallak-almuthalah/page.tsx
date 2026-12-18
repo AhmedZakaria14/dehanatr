@@ -14,7 +14,7 @@ export default function BlogPost4() {
     "headline": "لماذا تتهالك المظلة بعد سنة في الرياض؟ — الأسباب والحل",
     "image": siteImages.blog.post4,
     "author": { "@type": "Organization", "name": "معلم دهانات الرياض" },
-    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://dahanat-alriyadh.com/images/logo.png" } },
+    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://www.paintriyadh.com/images/logo.png" } },
     "datePublished": "2025-03-01"
   };
 

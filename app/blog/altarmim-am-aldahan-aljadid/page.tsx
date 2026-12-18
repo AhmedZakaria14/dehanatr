@@ -14,7 +14,7 @@ export default function BlogPost5() {
     "headline": "الترميم أم الدهان الجديد؟ — متى تحتاج كل منهما",
     "image": siteImages.blog.post1,
     "author": { "@type": "Organization", "name": "معلم دهانات الرياض" },
-    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://dahanat-alriyadh.com/images/logo.png" } },
+    "publisher": { "@type": "Organization", "name": "معلم دهانات الرياض", "logo": { "@type": "ImageObject", "url": "https://www.paintriyadh.com/images/logo.png" } },
     "datePublished": "2025-02-25"
   };
 

@@ -31,7 +31,7 @@ export default function ServicesPage() {
     "itemListElement": services.map((service, index) => ({
       "@type": "ListItem",
       "position": index + 1,
-      "url": `https://dahanat-alriyadh.com${service.link}`,
+      "url": `https://www.paintriyadh.com${service.link}`,
       "name": service.title
     }))
   };

@@ -22,7 +22,7 @@ export default function BlogPost1() {
       "name": "معلم دهانات الرياض",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://dahanat-alriyadh.com/images/logo.png"
+        "url": "https://www.paintriyadh.com/images/logo.png"
       }
     },
     "datePublished": "2025-03-15"
