@@ -1,0 +1,19 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+
+export const metadata = {"title":{"absolute":"تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران"},"description":"احسب مساحة الجدران والسقف بمثال عملي، وتعرّف على البنود التي تغيّر سعر المتر قبل طلب عرض دهان لشقتك في الرياض.","alternates":{"canonical":"https://www.paintriyadh.com/painting-cost-riyadh"},"openGraph":{"title":"تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران","description":"احسب مساحة الجدران والسقف بمثال عملي، وتعرّف على البنود التي تغيّر سعر المتر قبل طلب عرض دهان لشقتك في الرياض.","url":"https://www.paintriyadh.com/painting-cost-riyadh","type":"article","locale":"ar_SA"}};
+export default function PriceGuide(){
+ return <><Header />
+  <main dir="rtl" className="mx-auto w-full max-w-4xl px-5 pb-20 pt-32 text-right">
+    <a href="/" className="underline">الرئيسية</a>
+    <article>
+      <h1 className="mt-6 text-3xl font-bold leading-relaxed">تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران</h1>
+      <p className="my-5 text-lg leading-9">احسب مساحة الجدران والسقف بمثال عملي، وتعرّف على البنود التي تغيّر سعر المتر قبل طلب عرض دهان لشقتك في الرياض.</p>
+      <section className="my-8"><h2 className="mb-3 text-2xl font-bold">ابدأ بمساحة الجدران</h2><p className="leading-8">لو كانت غرفتك ٥ × ٤ أمتار وارتفاعها ٣ أمتار، فمحيطها ١٨ مترًا. اضرب المحيط في الارتفاع لتحصل على ٥٤ مترًا مربعًا للجدران قبل خصم الفتحات. إذا كانت مساحة الباب والشباك معًا ٥ أمتار مربعة، يصبح الصافي ٤٩ مترًا مربعًا.</p><p className="mt-3 leading-8">مساحة السقف ٢٠ مترًا مربعًا. لو اتفقت مع المعلم على دهان السقف بنفس سعر الجدران وخصم الفتحات، تصبح المساحة المحتسبة ٦٩ مترًا مربعًا. كرّر الحساب لكل غرفة ثم اجمع النتائج.</p></section>
+<section className="my-8"><h2 className="mb-3 text-2xl font-bold">كيف تقارن سعر المتر؟</h2><p className="leading-8">اضرب المساحة المتفق عليها في سعر المتر المكتوب في العرض، ثم أضف البنود المنفصلة فقط. لو كانت الخامات مشمولة، لا تضف ثمن العبوات مرة ثانية. تأكد من وحدة القياس لأن بعض العروض تُسعّر الغرفة كاملة.</p><p className="mt-3 leading-8">في شقة مأهولة بالرياض، اسأل من سيتولى تحريك الأثاث وتغطيته وتنظيف المكان. عند تغيير لون داكن إلى فاتح، اطلب تحديد عدد الأوجه وما يحدث لو احتاج الجدار وجهًا إضافيًا.</p></section>
+<section className="my-8"><h2 className="mb-3 text-2xl font-bold">متى تطلب معاينة قبل الاتفاق؟</h2><p className="leading-8">إذا ظهر تقشّر أو أثر رطوبة، أرسل صورة قريبة وصورة للجدار بالكامل. اطلب فصل تكلفة معالجة السبب وإصلاح السطح عن تكلفة الدهان. بهذه الطريقة تقدر تقارن عرض التجديد بعرض الترميم على أساس واضح.</p><p className="mt-3 leading-8">لإعداد طلبك اذكر الحي، وعدد الغرف، وارتفاع السقف، واللون الحالي والمطلوب، وموعد استلام الشقة. أرفق مقاسات الغرف بدل الاكتفاء بمساحة الشقة في العقد.</p></section>
+      <nav className="flex flex-wrap gap-5 border-t pt-6" aria-label="خدمات مرتبطة"><a className="underline" href="/services/painting">الدهانات الداخلية والخارجية</a><a className="underline" href="/services/renovation">ترميم المنازل</a><a className="underline" href="/contact">طلب عرض سعر للدهان</a></nav>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران","description":"احسب مساحة الجدران والسقف بمثال عملي، وتعرّف على البنود التي تغيّر سعر المتر قبل طلب عرض دهان لشقتك في الرياض.","mainEntityOfPage":"https://www.paintriyadh.com/painting-cost-riyadh","inLanguage":"ar"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران","item":"https://www.paintriyadh.com/painting-cost-riyadh"}]}]})}}/>
+    </article>
+  </main><Footer /></>
+}

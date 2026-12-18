@@ -266,6 +266,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+      <aside dir="rtl" className="mx-auto max-w-4xl px-5 py-10 text-center"><a className="text-lg font-bold underline underline-offset-4" href="/painting-cost-riyadh">تكلفة دهان شقة في الرياض وكيف تحسب مساحة الجدران</a></aside>
       </main>
       <Footer />
       <WhatsAppButton />
