@@ -8,6 +8,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import CallButton from '@/components/CallButton';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services/painting' },
   title: 'دهانات داخلية وخارجية بالرياض | جوتن 5000 بضمان 5 سنوات',
   description: 'دهانات داخلية وخارجية بالرياض بجوتن 5000 ودهانات الجزيرة. معالجة رطوبة قبل الدهان. ضمان 5 سنوات. تشطيب منازل وفلل في جميع أحياء الرياض ☎️ 0598971755',
 };
@@ -218,6 +219,15 @@ export default function PaintingServicePage() {
             </a>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">اذكر أبعاد الغرف وارتفاع السقف وحالة الدهان القديم. اطلب توضيح نوع الدهان وعدد الأوجه وأعمال المعجون، وهل السعر يشمل الأسقف وحماية الأثاث.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/gypsum">تركيب جبس بورد بالرياض</a>
+            <a className="underline underline-offset-4" href="/services/epoxy">دهانات إيبوكسي بالرياض</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"دهانات داخلية وخارجية بالرياض","item":"https://www.paintriyadh.com/services/painting"}]},{"@type":"Service","name":"دهانات داخلية وخارجية بالرياض","url":"https://www.paintriyadh.com/services/painting","areaServed":"الرياض"}]}) }} />
       </main>
       <Footer />
       <WhatsAppButton />

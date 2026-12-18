@@ -9,6 +9,7 @@ import CallButton from '@/components/CallButton';
 import { siteImages } from '@/lib/siteImages';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services' },
   title: 'خدمات دهانات الرياض | دهانات داخلية خارجية جبس بورد إيبوكسي',
   description: 'خدمات دهانات الرياض الشاملة: دهانات داخلية وخارجية، جبس بورد، إيبوكسي، مظلات، ترميم، ورق جدران. معلم دهانات بالرياض ☎️ 0598971755',
 };

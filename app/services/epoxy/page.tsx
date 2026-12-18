@@ -7,6 +7,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import CallButton from '@/components/CallButton';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services/epoxy' },
   title: 'دهانات إيبوكسي الرياض | أرضيات وجدران إيبوكسي احترافية',
   description: 'دهانات إيبوكسي بالرياض للمطابخ والمستودعات والحمامات. مقاوم للرطوبة والكيماويات. معلم دهانات الرياض ☎️ 0598971755',
 };
@@ -43,6 +44,15 @@ export default function EpoxyServicePage() {
             </p>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">اذكر مساحة الأرضية واستخدامها، مثل موقف سيارات أو مخزن، وحالة الخرسانة الحالية. قارن سماكة النظام وتجهيز السطح ومدة توقف المكان عن الاستخدام.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/renovation">ترميم المنازل بالرياض</a>
+            <a className="underline underline-offset-4" href="/services/wallpaper">تركيب ورق جدران بالرياض</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"دهانات إيبوكسي بالرياض","item":"https://www.paintriyadh.com/services/epoxy"}]},{"@type":"Service","name":"دهانات إيبوكسي بالرياض","url":"https://www.paintriyadh.com/services/epoxy","areaServed":"الرياض"}]}) }} />
       </main>
       <Footer />
       <WhatsAppButton />

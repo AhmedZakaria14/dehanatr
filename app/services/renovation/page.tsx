@@ -7,6 +7,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import CallButton from '@/components/CallButton';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services/renovation' },
   title: 'ترميم منازل الرياض | معالجة رطوبة وترميم شامل',
   description: 'ترميم منازل وفلل بالرياض: معالجة رطوبة، إصلاح شقوق، تجديد تشطيبات. خبرة 10 سنوات. معلم دهانات الرياض ☎️ 0598971755',
 };
@@ -43,6 +44,15 @@ export default function RenovationServicePage() {
             </p>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">رتّب الأعمال حسب الغرفة وسجّل العيوب الظاهرة بالصور. اطلب عرضًا يفصل بين إزالة التشطيبات القديمة وأعمال الإصلاح والتشطيب ونقل المخلفات.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/wallpaper">تركيب ورق جدران بالرياض</a>
+            <a className="underline underline-offset-4" href="/services/shelters">تركيب مظلات بالرياض</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"ترميم المنازل بالرياض","item":"https://www.paintriyadh.com/services/renovation"}]},{"@type":"Service","name":"ترميم المنازل بالرياض","url":"https://www.paintriyadh.com/services/renovation","areaServed":"الرياض"}]}) }} />
       </main>
       <Footer />
       <WhatsAppButton />

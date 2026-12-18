@@ -7,6 +7,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import CallButton from '@/components/CallButton';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services/tiles' },
   title: 'تركيب قرميد الرياض | قرميد واجهات وأسقف احترافي',
   description: 'تركيب قرميد بالرياض للواجهات والأسقف. جودة عالية وتركيب احترافي. فحص الجبس قبل التركيب. معلم دهانات الرياض ☎️ 0598971755',
 };
@@ -34,6 +35,15 @@ export default function TilesServicePage() {
             </p>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">أرسل أبعاد السطح وصور الميول والحواف. اطلب تسعير القرميد والهيكل والعزل وقطع الزوايا كلًّا على حدة لتسهيل المقارنة.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/painting">دهانات داخلية وخارجية بالرياض</a>
+            <a className="underline underline-offset-4" href="/services/gypsum">تركيب جبس بورد بالرياض</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"تركيب قرميد بالرياض","item":"https://www.paintriyadh.com/services/tiles"}]},{"@type":"Service","name":"تركيب قرميد بالرياض","url":"https://www.paintriyadh.com/services/tiles","areaServed":"الرياض"}]}) }} />
       </main>
       <Footer />
       <WhatsAppButton />

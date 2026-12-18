@@ -7,6 +7,7 @@ import CallButton from '@/components/CallButton';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/contact' },
   title: 'اتصل بمعلم دهانات الرياض | استشارة مجانية وعرض سعر',
   description: 'تواصل مع معلم دهانات الرياض للحصول على استشارة مجانية وعرض سعر. هاتف وواتساب: 0598971755. نخدم جميع أحياء الرياض.',
 };

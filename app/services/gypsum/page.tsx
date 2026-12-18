@@ -7,6 +7,7 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import CallButton from '@/components/CallButton';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/services/gypsum' },
   title: 'جبس بورد الرياض | أسقف معلقة وديكورات جدارية',
   description: 'أعمال جبس بورد بالرياض: أسقف معلقة، ديكورات جدارية، تقسيمات. تركيب احترافي بضمان الجودة. معلم دهانات الرياض ☎️ 0598971755',
 };
@@ -53,6 +54,15 @@ export default function GypsumServicePage() {
             </div>
           </div>
         </section>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">أرسل مخطط السقف وأبعاد الغرفة، وحدّد أماكن فتحات التكييف والإنارة. افصل في عرض السعر بين تكلفة الألواح والتشطيب والدهان النهائي.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/epoxy">دهانات إيبوكسي بالرياض</a>
+            <a className="underline underline-offset-4" href="/services/renovation">ترميم المنازل بالرياض</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.paintriyadh.com/"},{"@type":"ListItem","position":2,"name":"تركيب جبس بورد بالرياض","item":"https://www.paintriyadh.com/services/gypsum"}]},{"@type":"Service","name":"تركيب جبس بورد بالرياض","url":"https://www.paintriyadh.com/services/gypsum","areaServed":"الرياض"}]}) }} />
       </main>
       <Footer />
       <WhatsAppButton />

@@ -8,6 +8,7 @@ import CallButton from '@/components/CallButton';
 import { siteImages } from '@/lib/siteImages';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/about' },
   title: 'من نحن | معلم دهانات الرياض – خبرة 10 سنوات في الدهانات',
   description: 'تعرف على معلم دهانات الرياض — خبرة 10 سنوات، ضمان 5 سنوات على التشطيبات، معالجة الرطوبة قبل الدهان. نخدم جميع أحياء الرياض.',
 };
