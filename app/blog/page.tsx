@@ -8,6 +8,7 @@ import CallButton from '@/components/CallButton';
 import { siteImages } from '@/lib/siteImages';
 
 export const metadata: Metadata = {
+  alternates: { canonical: 'https://www.paintriyadh.com/blog' },
   title: 'مقالات دهانات الرياض | نصائح وحلول لمشاكل الدهانات',
   description: 'مقالات ونصائح من معلم دهانات الرياض: حلول لتقشير الدهان، مقارنة جوتن 5000 و2000، أفضل دهانات للمناخ الحار. ☎️ 0598971755',
 };
