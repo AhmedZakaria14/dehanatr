@@ -14,7 +14,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://dahanat-alriyadh.com'),
+  metadataBase: new URL('https://www.paintriyadh.com'),
   title: {
     template: '%s | معلم دهانات الرياض',
     default: 'معلم دهانات الرياض | دهانات احترافية بضمان 5 سنوات',
@@ -50,11 +50,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       "latitude": 24.7136,
       "longitude": 46.6753
     },
-    "url": "https://dahanat-alriyadh.com",
+    "url": "https://www.paintriyadh.com",
     "areaServed": "الرياض",
     "priceRange": "$$",
     "openingHours": "Mo-Sa 07:00-21:00",
-    "image": "https://dahanat-alriyadh.com/images/logo.png"
+    "image": "https://www.paintriyadh.com/images/logo.png"
   };
 
   return (

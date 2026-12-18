@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://dahanat-alriyadh.com/sitemap.xml',
+    sitemap: 'https://www.paintriyadh.com/sitemap.xml',
   };
 }
